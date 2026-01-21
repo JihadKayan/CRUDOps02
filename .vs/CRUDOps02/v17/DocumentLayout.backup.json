@@ -1,0 +1,266 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E82BE740-CD10-4118-A04B-F77A9B71283D}|Presentation\\Presentation.csproj|c:\\users\\jihad\\source\\repos\\crudops02\\presentation\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E82BE740-CD10-4118-A04B-F77A9B71283D}|Presentation\\Presentation.csproj|solutionrelative:presentation\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E82BE740-CD10-4118-A04B-F77A9B71283D}|Presentation\\Presentation.csproj|c:\\users\\jihad\\source\\repos\\crudops02\\presentation\\pages\\client\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E82BE740-CD10-4118-A04B-F77A9B71283D}|Presentation\\Presentation.csproj|solutionrelative:presentation\\pages\\client\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E82BE740-CD10-4118-A04B-F77A9B71283D}|Presentation\\Presentation.csproj|c:\\users\\jihad\\source\\repos\\crudops02\\presentation\\pages\\client\\addclient.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E82BE740-CD10-4118-A04B-F77A9B71283D}|Presentation\\Presentation.csproj|solutionrelative:presentation\\pages\\client\\addclient.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E82BE740-CD10-4118-A04B-F77A9B71283D}|Presentation\\Presentation.csproj|c:\\users\\jihad\\source\\repos\\crudops02\\presentation\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E82BE740-CD10-4118-A04B-F77A9B71283D}|Presentation\\Presentation.csproj|solutionrelative:presentation\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E82BE740-CD10-4118-A04B-F77A9B71283D}|Presentation\\Presentation.csproj|c:\\users\\jihad\\source\\repos\\crudops02\\presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E82BE740-CD10-4118-A04B-F77A9B71283D}|Presentation\\Presentation.csproj|solutionrelative:presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91E28986-12D9-4595-A7E9-57E7E9DAC486}|DataAccess\\DataAccess.csproj|c:\\users\\jihad\\source\\repos\\crudops02\\dataaccess\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91E28986-12D9-4595-A7E9-57E7E9DAC486}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91E28986-12D9-4595-A7E9-57E7E9DAC486}|DataAccess\\DataAccess.csproj|c:\\users\\jihad\\source\\repos\\crudops02\\dataaccess\\dataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{91E28986-12D9-4595-A7E9-57E7E9DAC486}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\dataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E82BE740-CD10-4118-A04B-F77A9B71283D}|Presentation\\Presentation.csproj|c:\\users\\jihad\\source\\repos\\crudops02\\presentation\\presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E82BE740-CD10-4118-A04B-F77A9B71283D}|Presentation\\Presentation.csproj|solutionrelative:presentation\\presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C4E924B-AA08-4927-BCF7-5A9E2F65930A}|BusinessLogic\\BusinessLogic.csproj|c:\\users\\jihad\\source\\repos\\crudops02\\businesslogic\\businesslogic.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1C4E924B-AA08-4927-BCF7-5A9E2F65930A}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\businesslogic.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E82BE740-CD10-4118-A04B-F77A9B71283D}|Presentation\\Presentation.csproj|c:\\users\\jihad\\source\\repos\\crudops02\\presentation\\pages\\client\\updateclient.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E82BE740-CD10-4118-A04B-F77A9B71283D}|Presentation\\Presentation.csproj|solutionrelative:presentation\\pages\\client\\updateclient.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1539C66B-0196-48B4-B8B0-776ABEEA5E57}|BusinessModels\\BusinessModels.csproj|c:\\users\\jihad\\source\\repos\\crudops02\\businessmodels\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1539C66B-0196-48B4-B8B0-776ABEEA5E57}|BusinessModels\\BusinessModels.csproj|solutionrelative:businessmodels\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C4E924B-AA08-4927-BCF7-5A9E2F65930A}|BusinessLogic\\BusinessLogic.csproj|c:\\users\\jihad\\source\\repos\\crudops02\\businesslogic\\clientbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C4E924B-AA08-4927-BCF7-5A9E2F65930A}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\clientbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E82BE740-CD10-4118-A04B-F77A9B71283D}|Presentation\\Presentation.csproj|c:\\users\\jihad\\source\\repos\\crudops02\\presentation\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E82BE740-CD10-4118-A04B-F77A9B71283D}|Presentation\\Presentation.csproj|solutionrelative:presentation\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1539C66B-0196-48B4-B8B0-776ABEEA5E57}|BusinessModels\\BusinessModels.csproj|c:\\users\\jihad\\source\\repos\\crudops02\\businessmodels\\messagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1539C66B-0196-48B4-B8B0-776ABEEA5E57}|BusinessModels\\BusinessModels.csproj|solutionrelative:businessmodels\\messagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\Presentation\\appsettings.json",
+              "RelativeDocumentMoniker": "Presentation\\appsettings.json",
+              "ToolTip": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\Presentation\\appsettings.json",
+              "RelativeToolTip": "Presentation\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-21T22:39:16.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DataAccess",
+              "DocumentMoniker": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\DataAccess\\DataAccess.csproj",
+              "RelativeDocumentMoniker": "DataAccess\\DataAccess.csproj",
+              "ToolTip": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\DataAccess\\DataAccess.csproj",
+              "RelativeToolTip": "DataAccess\\DataAccess.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-21T22:38:55.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Presentation",
+              "DocumentMoniker": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\Presentation\\Presentation.csproj",
+              "RelativeDocumentMoniker": "Presentation\\Presentation.csproj",
+              "ToolTip": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\Presentation\\Presentation.csproj",
+              "RelativeToolTip": "Presentation\\Presentation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-21T22:38:54.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BusinessLogic",
+              "DocumentMoniker": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\BusinessLogic\\BusinessLogic.csproj",
+              "RelativeDocumentMoniker": "BusinessLogic\\BusinessLogic.csproj",
+              "ToolTip": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\BusinessLogic\\BusinessLogic.csproj",
+              "RelativeToolTip": "BusinessLogic\\BusinessLogic.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-21T22:29:06.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "updateClient.cshtml",
+              "DocumentMoniker": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\Presentation\\Pages\\Client\\updateClient.cshtml",
+              "RelativeDocumentMoniker": "Presentation\\Pages\\Client\\updateClient.cshtml",
+              "ToolTip": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\Presentation\\Pages\\Client\\updateClient.cshtml",
+              "RelativeToolTip": "Presentation\\Pages\\Client\\updateClient.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T20:00:04.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddClient.cshtml",
+              "DocumentMoniker": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\Presentation\\Pages\\Client\\AddClient.cshtml",
+              "RelativeDocumentMoniker": "Presentation\\Pages\\Client\\AddClient.cshtml",
+              "ToolTip": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\Presentation\\Pages\\Client\\AddClient.cshtml",
+              "RelativeToolTip": "Presentation\\Pages\\Client\\AddClient.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T19:35:58.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\Presentation\\Pages\\Client\\Index.cshtml",
+              "RelativeDocumentMoniker": "Presentation\\Pages\\Client\\Index.cshtml",
+              "ToolTip": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\Presentation\\Pages\\Client\\Index.cshtml",
+              "RelativeToolTip": "Presentation\\Pages\\Client\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T19:33:00.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClientController.cs",
+              "DocumentMoniker": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\Presentation\\Controllers\\ClientController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Controllers\\ClientController.cs",
+              "ToolTip": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\Presentation\\Controllers\\ClientController.cs",
+              "RelativeToolTip": "Presentation\\Controllers\\ClientController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T19:32:19.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ClientBL.cs",
+              "DocumentMoniker": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\BusinessLogic\\ClientBL.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\ClientBL.cs",
+              "ToolTip": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\BusinessLogic\\ClientBL.cs",
+              "RelativeToolTip": "BusinessLogic\\ClientBL.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T19:08:39.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DbContext.cs",
+              "DocumentMoniker": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\DataAccess\\DbContext.cs",
+              "RelativeDocumentMoniker": "DataAccess\\DbContext.cs",
+              "ToolTip": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\DataAccess\\DbContext.cs",
+              "RelativeToolTip": "DataAccess\\DbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T18:58:57.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\Presentation\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\Presentation\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Presentation\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T19:30:56.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\Presentation\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Presentation\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\Presentation\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Presentation\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAgwBgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T19:31:19.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\BusinessModels\\Client.cs",
+              "RelativeDocumentMoniker": "BusinessModels\\Client.cs",
+              "ToolTip": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\BusinessModels\\Client.cs",
+              "RelativeToolTip": "BusinessModels\\Client.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T18:57:39.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MessageModel.cs",
+              "DocumentMoniker": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\BusinessModels\\MessageModel.cs",
+              "RelativeDocumentMoniker": "BusinessModels\\MessageModel.cs",
+              "ToolTip": "C:\\Users\\jihad\\source\\repos\\CRUDOps02\\BusinessModels\\MessageModel.cs",
+              "RelativeToolTip": "BusinessModels\\MessageModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T18:57:26.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d84ee353-0bef-5a41-a649-8f89aca5d84d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
